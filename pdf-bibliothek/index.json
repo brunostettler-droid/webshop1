@@ -1,31 +1,31 @@
 {
   "brandingRevision": "gegr-bronze-v1",
-  "generatedAt": "2026-12-20T09:24:55.802Z",
+  "generatedAt": "2026-12-21T10:35:05.925Z",
   "weeks": [
     {
-      "week": "2026-12-14",
-      "file": "Wochenplan-2026-12-14-8d5202340308.pdf",
-      "bytes": 1040198
-    },
-    {
       "week": "2026-12-21",
-      "file": "Wochenplan-2026-12-21-a2095d3adffc.pdf",
-      "bytes": 1034902
+      "file": "Wochenplan-2026-12-21-240ba1fde282.pdf",
+      "bytes": 1034903
     },
     {
       "week": "2026-12-28",
-      "file": "Wochenplan-2026-12-28-c5d0528ea16a.pdf",
-      "bytes": 1016512
+      "file": "Wochenplan-2026-12-28-454f0872687e.pdf",
+      "bytes": 1016513
     },
     {
       "week": "2027-01-04",
-      "file": "Wochenplan-2027-01-04-71cb15d33b00.pdf",
+      "file": "Wochenplan-2027-01-04-aa623c0db97f.pdf",
       "bytes": 1036419
     },
     {
       "week": "2027-01-11",
-      "file": "Wochenplan-2027-01-11-3aad238a5f13.pdf",
-      "bytes": 1017402
+      "file": "Wochenplan-2027-01-11-279aa1adc090.pdf",
+      "bytes": 1017403
+    },
+    {
+      "week": "2027-01-18",
+      "file": "Wochenplan-2027-01-18-02ab8cca4ef7.pdf",
+      "bytes": 1040317
     }
   ]
 }
